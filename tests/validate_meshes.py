@@ -12,5 +12,6 @@ for f in files:
     assert len(m.split(only_watertight=False))==expected,f.name
     assert abs(m.bounds[0,2])<.01,f'{f.name}: not on bed'
     if f.stem=='holder':assert np.allclose(m.extents,[48,45,13],atol=.01) and abs(m.volume-9830.266)<.01
-    if f.stem=='mount':assert np.allclose(m.extents,[59.7,45,13],atol=.01)
+    if f.stem=='mount':assert np.allclose(m.extents,[48,18.8,45],atol=.01)
+    if f.stem=='mount_flat':assert np.allclose(m.extents,[48,45,18.8],atol=.01)
     print(f'{f.name}: PASS, {expected} solid(s), {m.volume:.2f} mm³')

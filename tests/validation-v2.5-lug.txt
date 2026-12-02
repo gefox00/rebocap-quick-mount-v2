@@ -1,0 +1,12 @@
+V2.5 integrated watch-lug local smoke test — OpenSCAD STL render / trimesh topology
+holder.stl [48,45,13] watertight, 1 solid, 9830.266 mm³
+mount.stl [48,18.8,45] watertight, 1 solid, 10276.327 mm³
+mount_flat.stl [48,45,18.8] watertight, 1 solid, 10271.852 mm³
+male.stl [110.7,20,6.975] watertight, 1 solid, 5005.715 mm³
+female.stl [161.1,20,5.4] watertight, 1 solid, 6264.667 mm³
+torso.stl [38.7,30,5.4] watertight, 1 solid, 2253.699 mm³
+hinge_hard.stl [17.4,8.8,20] watertight, 1 solid, 1267.030 mm³
+hinge_soft.stl [32.7,20,5.4] watertight, 1 solid, 1444.773 mm³
+hinge_trials.stl [65.4,8.8,20] watertight, 3 solids, 3800.946 mm³
+All 9 above: min Z=0, no OpenSCAD warning/error.
+No physical fit, support-free slicing, fatigue, or full motion validation performed.

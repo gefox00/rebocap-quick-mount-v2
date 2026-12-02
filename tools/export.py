@@ -6,7 +6,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 def jobs(full=False):
     for p in ('mount','holder','male','female','torso','keeper','hinge_hard','hinge_soft','hinge_trials','pin_coupon','hole_coupon','mesh_coupon','plain_coupon'):
         yield p,{'part':p}
-    yield 'mount_edge',{'part':'mount','orientation':'edge'}
+    yield 'mount_flat',{'part':'mount','orientation':'flat'}
     for d in (2.1,2.2,2.3):
         yield f'hinge_hard_{d}',{'part':'hinge_hard','hard_bore':d}
     for p,L in [('male',45),('female',64)]:
