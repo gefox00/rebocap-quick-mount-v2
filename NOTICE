@@ -1,0 +1,18 @@
+Rebocap Quick Mount V2
+
+SPDX-License-Identifier: CERN-OHL-W-2.0
+
+The project's hardware design source (OpenSCAD, including experiments),
+generated CAD/STL/3MF files, supporting source code and design documentation
+are licensed under CERN Open Hardware Licence Version 2 - Weakly Reciprocal.
+See LICENSE for the unmodified licence text.
+
+Source Location: https://github.com/gefox00/rebocap-quick-mount-v2
+
+Prototype photographs and third-party trademarks are excluded from this
+licence grant; their respective rights are reserved.
+
+Commercial sales: Please contact the maintainer (gefox00) before selling
+printed parts or modified products based on this design, for example via
+https://github.com/gefox00/rebocap-quick-mount-v2/issues . This is a voluntary request, not an additional
+licence condition, permission requirement or restriction on commercial use.

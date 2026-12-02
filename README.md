@@ -57,9 +57,19 @@ TPUは平置き、既存の転写プレート・同心円インフィルを起�
 
 ## 公開について
 
-非公式プロジェクト。Rebocapとは無関係。商標は各権利者に帰属。ライセンスは作者の選択待ち（公開リポジトリにしただけではオープンソースライセンスは付与されない）。旧版STLは同梱しない。実物試作写真は作者提供の参考資料。
+非公式プロジェクト。Rebocapとは無関係。商標は各権利者に帰属。旧版STLは同梱しない。実物試作写真は作者提供の参考資料。
 
 大腿などの長尺バンドはプリンタの造形範囲を確認し、必要に応じて斜め配置すること。V2.4αの実際のスライス・印刷・装着試験は未実施。
+
+## ライセンス / Licence
+
+設計ソース（OpenSCAD・試験片を含む）、生成したSTL・3MF、付属コードおよび設計文書は **CERN-OHL-W-2.0** で公開します。正式な条件は [LICENSE](LICENSE) と [NOTICE](NOTICE) を参照してください。商用利用・改造・再配布はライセンスの条件に従って可能です。実物写真と第三者の商標はこのライセンスの対象外です。
+
+### 販売時のお願い / Commercial sales
+
+本設計を使用した造形品や改造品を BOOTH 等で販売する場合は、販売開始前に作者（gefox00）へ [GitHub Issues](https://github.com/gefox00/rebocap-quick-mount-v2/issues) などでご一報ください。どのような形で活用されるか把握するためのお願いです。事前許可制ではなく、CERN-OHL-W-2.0 に追加の義務や制限を課すものではありません。
+
+Hardware design sources (including experiments), generated CAD/STL/3MF files, supporting source code and design documentation are licensed under CERN-OHL-W-2.0. Prototype photographs and third-party trademarks are excluded. If you plan to sell printed parts or modified products based on this project, please contact the maintainer (gefox00) before starting sales. This is a voluntary request, not an additional licence condition or requirement for prior approval. Commercial use remains permitted under the licence.
 
 ## STL配布
 
